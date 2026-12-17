@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & Kaggle credentials
+.env
+kaggle.json
+
+# Datasets (large files)
+data/raw/*
+!data/raw/.gitkeep
+data/preprocessed/*
+!data/preprocessed/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models & outputs
+models/*.keras
+models/*.h5
+outputs/graphs/*
+!outputs/graphs/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/

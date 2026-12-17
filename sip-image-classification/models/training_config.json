@@ -1,0 +1,19 @@
+{
+  "model_type": "mobilenet_v2",
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "epochs": 12,
+  "learning_rate": 0.001,
+  "fine_tune_epochs": 6,
+  "fine_tune_lr": 1e-05,
+  "seed": 42,
+  "augment_train": false,
+  "weights": "imagenet",
+  "processed_dir": "C:\\Users\\HP\\sip\\sip-image-classification\\data\\processed",
+  "models_dir": "C:\\Users\\HP\\sip\\sip-image-classification\\models",
+  "num_classes": 38,
+  "device_mode": "CPU"
+}

@@ -1,0 +1,11 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "channels": 3,
+  "color_mode": "RGB",
+  "model_type": "mobilenet_v2",
+  "already_preprocessed": false,
+  "normalization": "mobilenet_v2 [-1, 1]"
+}
